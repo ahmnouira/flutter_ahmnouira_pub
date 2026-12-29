@@ -1,6 +1,5 @@
+import 'package:flutter_ahmnouira_pub/main.dart';
 import 'package:flutter_test/flutter_test.dart';
-
-import 'package:flutter_ahmnouira_pub/flutter_ahmnouira_pub.dart';
 
 void main() {
   test('adds one to input values', () {
