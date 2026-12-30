@@ -1,7 +1,8 @@
 name: ahmnouira_pub
-description: "Flutter template for my library."
+description: "Flutter template for my packages"
 version: 0.0.1
-homepage:
+repository: https://github.com/ahmnouira/flutter_ahmnouira_pub
+homepage: https://github.com/ahmnouira/flutter_ahmnouira_pub
 
 environment:
   sdk: ^3.13.7
