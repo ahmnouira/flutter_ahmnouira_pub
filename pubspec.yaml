@@ -3,6 +3,9 @@ description: "Flutter template for my packages"
 version: 0.0.1
 repository: https://github.com/ahmnouira/flutter_ahmnouira_pub
 homepage: https://github.com/ahmnouira/flutter_ahmnouira_pub
+issue_tracker: https://github.com/ahmnouira/flutter_ahmnouira_pub/issues
+topics:
+  - ahmnouira
 
 environment:
   sdk: ^3.13.7
